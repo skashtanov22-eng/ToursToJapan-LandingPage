@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Премиальные авторские туры в Японию">
+<title>Туры в Японию — Туда в Японию</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero" id="top">
+<nav class="main-nav" aria-label="Основная навигация">
+<a class="brand" href="#top" aria-label="Туда в Японию — на главную">ТУДА В<br>ЯПОНИЮ</a>
+<a href="#about">О нас</a>
+<a href="#routes">Маршруты</a>
+<a href="#reviews">Отзывы</a>
+</nav>
+<div class="hero-copy">
+<p class="eyebrow">Путешествия с характером</p>
+<h1>Туры<br><em>в Японию</em></h1>
+<p>Откройте страну, где древние традиции встречаются с будущим.</p>
+<button class="primary-button" type="button" data-open>Забронировать тур</button>
+</div>
+
+<div class="hero-japan-banner" aria-label="Японский пейзаж с Фудзи и пагодой">
+<svg class="hero-japan-svg" viewBox="0 0 800 470" role="img" aria-labelledby="heroJapanTitle heroJapanDesc" xmlns="http://www.w3.org/2000/svg">
+<title id="heroJapanTitle">Гора Фудзи, пагода и красное солнце</title>
+<desc id="heroJapanDesc">Японская пейзажная композиция в стиле тушевой графики sumi-e.</desc>
+<defs>
+<filter id="sumi-rough"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="12" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="2.8"/></filter>
+<filter id="ink-blur"><feGaussianBlur stdDeviation="2.5"></feGaussianBlur></filter>
+<radialGradient id="sun-gradient" cx="35%" cy="30%"><stop offset="0%" stop-color="#f35a36"/><stop offset="72%" stop-color="#dc2e13"/><stop offset="100%" stop-color="#bd1f0c"/></radialGradient>
+<mask id="sun-brush-mask"><rect width="800" height="470" fill="black"/><circle cx="486" cy="125" r="91" fill="white"/><path d="M405 83 C442 92 474 88 517 82 M401 105 C446 116 485 108 560 101 M400 132 C448 140 505 132 562 126 M408 157 C460 164 514 155 552 150" stroke="black" stroke-width="7" opacity=".8"/></mask>
+</defs>
+<circle class="hero-sun" cx="486" cy="125" r="91" fill="url(#sun-gradient)" mask="url(#sun-brush-mask)"/>
+<g class="sun-strokes"><path d="M417 88 C453 96 492 91 542 84"></path><path d="M407 112 C451 119 506 113 558 105"></path><path d="M407 139 C455 147 507 139 558 133"></path><path d="M419 163 C458 169 507 162 545 156"></path></g>
+<g class="far-mountains" filter="url(#sumi-rough)"><path d="M26 315 C72 287 106 296 143 273 C180 250 205 278 244 250 C279 225 302 258 341 237 C373 220 403 249 433 226 C466 204 492 236 531 215 C570 194 598 232 634 209 C678 181 723 214 774 191"/><path d="M0 342 C69 316 110 329 161 310 C211 292 251 318 302 291 C352 264 398 303 447 278 C501 251 538 289 592 263 C656 234 709 267 800 232"/></g>
+<g class="fuji-mountain" filter="url(#sumi-rough)"><path d="M96 345 C168 326 229 296 284 249 C341 201 390 143 441 62 C448 51 455 39 462 27 C470 43 478 61 488 78 C531 151 579 211 636 260 C681 298 727 320 786 341"/><path d="M105 345 C192 321 248 286 302 235 C351 188 401 111 462 27"/><path d="M462 27 C511 130 564 205 636 260 C689 300 738 322 786 341"/><path class="fuji-snow" d="M401 126 C424 92 447 52 462 27 C480 64 499 104 522 138 C499 126 480 119 462 126 C441 116 423 119 401 126Z"/><path d="M225 304 C271 278 306 248 340 203"/><path d="M258 314 C303 286 337 250 367 213"/><path d="M568 243 C601 273 636 298 680 316"/><path d="M596 267 C629 292 657 307 700 323"/></g>
+<g class="mountain-mist" filter="url(#ink-blur)"><path d="M45 342 C145 322 238 342 330 331"></path><path d="M270 344 C375 322 468 348 575 334"></path><path d="M500 346 C611 321 705 345 790 334"></path></g>
+<g class="pagoda" filter="url(#sumi-rough)" transform="translate(565 166)"><path d="M91 9 L91 58"></path><path d="M83 15 L99 15"></path><path d="M86 7 L96 7"></path><path d="M54 67 C70 57 112 57 128 67 L139 75 C112 71 72 71 44 75Z"/><path d="M66 75 L66 101"></path><path d="M117 75 L117 101"></path><path d="M62 101 L121 101"></path><path d="M39 109 C61 97 123 97 145 109 L157 118 C123 113 61 113 27 118Z"/><path d="M53 118 L53 153"></path><path d="M132 118 L132 153"></path><path d="M48 153 L137 153"></path><path d="M22 162 C53 146 132 146 163 162 L179 173 C134 166 51 166 7 173Z"/><path d="M38 173 L38 226"></path><path d="M147 173 L147 226"></path><path d="M32 226 L153 226"></path><path d="M20 237 C55 230 133 230 168 237"></path><path d="M11 248 C54 240 140 240 178 248"></path><path d="M76 123 L76 149"></path><path d="M94 123 L94 149"></path><path d="M112 123 L112 149"></path><path d="M58 179 L58 221"></path><path d="M80 179 L80 221"></path><path d="M104 179 L104 221"></path><path d="M127 179 L127 221"></path></g>
+<g class="bamboo"><path d="M58 440 C61 396 68 349 79 302"></path><path d="M86 443 C91 394 101 355 119 316"></path><path d="M118 445 C127 397 144 363 166 333"></path><path d="M74 350 C50 340 33 326 20 305"></path><path d="M82 332 C105 318 120 299 128 275"></path><path d="M105 371 C82 363 65 350 50 333"></path><path d="M112 352 C136 338 151 320 160 298"></path><path d="M143 384 C119 375 103 363 90 346"></path><path d="M151 366 C172 352 187 335 193 314"></path><path d="M28 306 C45 298 58 299 69 307"></path><path d="M32 318 C48 313 59 315 69 324"></path><path d="M121 278 C135 271 147 272 157 280"></path><path d="M119 291 C136 287 149 290 158 298"></path><path d="M88 346 C104 338 117 339 128 347"></path><path d="M91 359 C106 355 119 357 129 365"></path><path d="M155 300 C170 294 181 297 190 306"></path><path d="M158 313 C173 310 185 313 193 321"></path></g>
+<g class="water-lines"><path d="M220 369 C316 361 409 372 493 366"></path><path d="M282 385 C362 378 435 388 520 382"></path><path d="M390 401 C468 394 550 403 628 397"></path><path d="M525 416 C603 409 685 416 754 411"></path></g>
+<g class="birds"><path d="M626 80 C639 68 651 68 663 80"></path><path d="M663 80 C675 68 687 68 699 80"></path><path d="M704 119 C714 110 724 110 734 119"></path><path d="M734 119 C744 110 754 110 764 119"></path></g>
+</svg>
+</div>
+</header>
+
+<main>
+
+<section id="about" class="about-gallery reveal">
+<div class="about-heading">
+<span class="section-no">01 / О НАС</span>
+<h2>Япония,<br>которую<br><em>чувствуешь</em></h2>
+<p>Откройте места, которые мы включаем в наши авторские путешествия.</p>
+</div>
+<div class="places-gallery" aria-label="Туристические места Японии">
+<button class="place-card" type="button" data-place="fuji"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/95a25c29f37f55b54bb8f754a4642d8de4cde928.jpg" alt="Пагода Тюрейто и гора Фудзи"><span class="place-number">01</span><span class="place-caption"><b>Фудзияма</b><small>Пагода Тюрейто</small></span></button>
+<button class="place-card" type="button" data-place="kyoto"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Традиционная улица Киото"><span class="place-number">02</span><span class="place-caption"><b>Киото</b><small>Город храмов</small></span></button>
+<button class="place-card" type="button" data-place="tokyo"><img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=1000&q=85" alt="Улица Токио"><span class="place-number">03</span><span class="place-caption"><b>Токио</b><small>Ритм будущего</small></span></button>
+<button class="place-card" type="button" data-place="kinkakuji"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/8815619020ea17a80b56358f67f54149cee0669c.jpg" alt="Золотой павильон Кинкаку-дзи"><span class="place-number">04</span><span class="place-caption"><b>Кинкаку-дзи</b><small>Золотой павильон</small></span></button>
+<button class="place-card" type="button" data-place="osaka"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/8d1ec5e46900e482101e15663667f6243043d766.jpg" alt="Замок Осака среди сакуры"><span class="place-number">05</span><span class="place-caption"><b>Осака</b><small>Замок Осака-дзё</small></span></button>
+<button class="place-card" type="button" data-place="fushimi"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/e5b84c1b284e20b56608399601988666604919ef.jpg" alt="Ворота тории в Фусими Инари"><span class="place-number">06</span><span class="place-caption"><b>Фусими Инари</b><small>Тысячи тории</small></span></button>
+<button class="place-card" type="button" data-place="miyajima"><img src="https://blog.japanwondertravel.com/wp-content/uploads/2018/06/DSC_0627.jpg" alt="Ворота Ицукусима на Миядзиме"><span class="place-number">07</span><span class="place-caption"><b>Миядзима</b><small>Святилище Ицукусима</small></span></button>
+<button class="place-card" type="button" data-place="nara"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/b1eb9ee4d2a7b403da45a1b7719d7569afc3510a.jpg" alt="Олень в парке Нары"><span class="place-number">08</span><span class="place-caption"><b>Нара</b><small>Древняя столица</small></span></button>
+<button class="place-card" type="button" data-place="matsumoto"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/866ace526662683baf67b2b80183beb25b135904.jpg" alt="Замок Мацумото"><span class="place-number">09</span><span class="place-caption"><b>Мацумото</b><small>Замок ворона</small></span></button>
+<button class="place-card" type="button" data-place="autumn"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/c2676d225d71936bd40a07d95c7457854a733da5.jpg" alt="Пагода среди осенних клёнов"><span class="place-number">10</span><span class="place-caption"><b>Осенний Киото</b><small>Алые клёны</small></span></button>
+</div>
+<div class="gallery-hint"><span>Листайте в сторону</span><span>→</span></div>
+</section>
+
+<section id="contrast" class="contrast-section reveal">
+<div class="contrast-heading">
+<span class="section-no">02 / ПОЧЕМУ ЯПОНИЯ</span>
+<h2>Страна<br><em>контрастов</em></h2>
+<p>Здесь каждый день превращается в историю: от первого глотка матча до ночных огней большого города.</p>
+</div>
+<div class="contrast-stack">
+<article class="contrast-block"><button class="contrast-photo" type="button" data-contrast="food"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/4a645415a3a01624dc3fae02a8968ab3824d772f.jpg" alt="Рамен и японская уличная еда"><span class="contrast-photo-number">01</span><span class="contrast-photo-icon">+</span></button><div class="contrast-copy"><span class="contrast-label">Гастрономия</span><h3>Вкус, который<br><em>остаётся</em></h3><p>От шумного рынка до маленькой лапшичной, где рецепт хранят несколько поколений.</p></div></article>
+<article class="contrast-block"><button class="contrast-photo" type="button" data-contrast="traditions"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/b963f924aeee5033a3a2994c64995b8c3b41064c.jpg" alt="Японская чайная церемония"><span class="contrast-photo-number">02</span><span class="contrast-photo-icon">+</span></button><div class="contrast-copy"><span class="contrast-label">Традиции</span><h3>Время здесь<br><em>замедляется</em></h3><p>Чайная церемония, деревянные храмы и жесты, в которых больше смысла, чем в словах.</p></div></article>
+<article class="contrast-block"><button class="contrast-photo" type="button" data-contrast="nature"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/e76c9fcbb22c6dab4d5cd58db1b1f7ab626d24b5.jpg" alt="Гора Фудзи и осенние клёны"><span class="contrast-photo-number">03</span><span class="contrast-photo-icon">+</span></button><div class="contrast-copy"><span class="contrast-label">Природа</span><h3>Тишина<br><em>больших гор</em></h3><p>Рассвет у озера, кедровые тропы и Фудзи, которая каждый раз выглядит по-новому.</p></div></article>
+<article class="contrast-block"><button class="contrast-photo" type="button" data-contrast="impressions"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/72fbffd8d1b994b10b61a55cb3828b86cbcb1d50.jpg" alt="Ночная улица Сибуя в Токио"><span class="contrast-photo-number">04</span><span class="contrast-photo-icon">+</span></button><div class="contrast-copy"><span class="contrast-label">Впечатления</span><h3>Город,<br><em>который не спит</em></h3><p>Неоновые улицы, караоке до рассвета и ощущение, что будущее уже наступило.</p></div></article>
+</div>
+</section>
+
+<section id="dates" class="dates reveal">
+<span class="section-no">03 / ДАТЫ ТУРОВ</span>
+<h2>Выберите<br><em>свой сезон</em></h2>
+<div class="cards">
+<article><small>12—21 АПРЕЛЯ 2027</small><h3>Сакура</h3><p>Токио · Киото · Фудзияма</p><strong>от 289 000 ₽</strong></article>
+<article><small>18—27 МАЯ 2027</small><h3>Золотой путь</h3><p>Токио · Нара · Осака</p><strong>от 249 000 ₽</strong></article>
+<article><small>02—11 НОЯБРЯ 2027</small><h3>Алые клёны</h3><p>Киото · Канадзава · Токио</p><strong>от 269 000 ₽</strong></article>
+</div>
+</section>
+
+<section id="routes" class="routes reveal">
+<div class="routes-heading">
+<span class="section-no">04 / МАРШРУТЫ</span>
+<h2>Путешествия<br>с <em>историей</em></h2>
+<p>Семь направлений, семь разных состояний и впечатления, которые остаются надолго.</p>
+</div>
+<div class="route-stack">
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/275ea0bae3df4ebf9e3c24416aa1a88427baa539.jpg" alt="Храм и пагода в Киото"><div class="route-card-content"><span class="route-number">01</span><span class="route-tag">Культурный маршрут</span><h3>Киото</h3><p>Храмы, сады и тишина, в которой слышно собственные мысли.</p><button class="route-more" type="button" data-route="kyoto">Подробнее <span>→</span></button></div></article>
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/cd7e8b0e293e2561810056df97551a56fb4639aa.jpg" alt="Ночная улица Сибуя в Токио"><div class="route-card-content"><span class="route-number">02</span><span class="route-tag">Городской маршрут</span><h3>Токио</h3><p>Неон, маленькие бары и город, который постоянно придумывает себя заново.</p><button class="route-more" type="button" data-route="tokyo">Подробнее <span>→</span></button></div></article>
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/b1eb9ee4d2a7b403da45a1b7719d7569afc3510a.jpg" alt="Олень в парке Нары"><div class="route-card-content"><span class="route-number">03</span><span class="route-tag">Маршрут открытия</span><h3>Нара</h3><p>Древние храмы, зелёные парки и самые вежливые жители Японии.</p><button class="route-more" type="button" data-route="nara">Подробнее <span>→</span></button></div></article>
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/37d103f24c81e67de6110ea2acb0859fb909f7f0.jpg" alt="Ворота тории на острове Миядзима"><div class="route-card-content"><span class="route-number">04</span><span class="route-tag">Маршрут тишины</span><h3>Миядзима</h3><p>Остров, где красные ворота встречаются с морем и закатным небом.</p><button class="route-more" type="button" data-route="miyajima">Подробнее <span>→</span></button></div></article>
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/f88ab5b5653369613fd89328be39893739551e59.jpg" alt="Замок Осака"><div class="route-card-content"><span class="route-number">05</span><span class="route-tag">Исторический маршрут</span><h3>Осака</h3><p>Самурайские истории, замок над городом и энергия улиц Дотонбори.</p><button class="route-more" type="button" data-route="osaka">Подробнее <span>→</span></button></div></article>
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/0a2ba2af0e86d0c69ff7cb0a161869550ae4bcc5.jpg" alt="Гора Фудзи и пагода"><div class="route-card-content"><span class="route-number">06</span><span class="route-tag">Природный маршрут</span><h3>Фудзи</h3><p>Рассветы у озера, горные тропы и встреча с символом Японии.</p><button class="route-more" type="button" data-route="fuji">Подробнее <span>→</span></button></div></article>
+<article class="route-card"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/d8d55e9945d7e995547aeec6574a411ae22f02c6.jpg" alt="Большой Будда в Камакуре"><div class="route-card-content"><span class="route-number">07</span><span class="route-tag">Маршрут внутреннего роста</span><h3>Камакура</h3><p>Морской воздух, старинные святилища и спокойствие, которое приходит само.</p><button class="route-more" type="button" data-route="kamakura">Подробнее <span>→</span></button></div></article>
+</div>
+</section>
+
+<section id="benefits" class="benefits reveal">
+<span class="section-no">05 / ПОЧЕМУ МЫ</span>
+<h2>Всё уже<br><em>продумано</em></h2>
+<div class="benefit-grid">
+<div><b>01</b><h3>Малые группы</h3><p>До 10 путешественников в одном туре.</p></div>
+<div><b>02</b><h3>Локальные эксперты</h3><p>Показываем настоящую Японию глазами местных жителей.</p></div>
+<div><b>03</b><h3>Комфорт</h3><p>Продуманный ритм без перегрузки и ненужной спешки.</p></div>
+</div>
+</section>
+
+<section id="faq" class="faq reveal">
+<span class="section-no">06 / ВАЖНЫЕ ВОПРОСЫ</span>
+<h2>Перед<br><em>поездкой</em></h2>
+<details><summary>Что входит в стоимость?</summary><p>Проживание, внутренние переезды, сопровождение и программа тура.</p></details>
+<details><summary>Нужна ли виза?</summary><p>Мы поможем подготовить документы и ответим на все вопросы.</p></details>
+<details><summary>Какой размер группы?</summary><p>Обычно от 6 до 10 человек.</p></details>
+<details><summary>Можно ли изменить программу?</summary><p>Да, мы обсуждаем индивидуальные пожелания до начала поездки.</p></details>
+</section>
+
+<section id="reviews" class="reviews reveal">
+<span class="section-no">07 / ОТЗЫВЫ</span>
+<h2>Говорят<br><em>путешественники</em></h2>
+<div class="review-track">
+<article><img src="https://i.pravatar.cc/100?img=1" alt="Анна"><p>«Япония оказалась ещё красивее, чем я представляла. Всё организовано идеально».</p><b>Анна, Москва</b><small>Тур «Сакура»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=2" alt="Илья"><p>«Очень сильная программа, прекрасные гиды и отличный баланс отдыха и впечатлений».</p><b>Илья, Санкт-Петербург</b><small>Тур «Золотой путь»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=3" alt="Мария"><p>«Наконец-то увидела настоящую Японию, а не только туристические места».</p><b>Мария, Казань</b><small>Тур «Алые клёны»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=4" alt="Ольга"><p>«Очень стильный и комфортный формат поездки. Хочется вернуться снова».</p><b>Ольга, Минск</b><small>Тур «Сакура»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=5" alt="Дмитрий"><p>«Маршрут продуман до мелочей, а команда всегда была на связи».</p><b>Дмитрий, Пермь</b><small>Тур «Токио»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=6" alt="Елена"><p>«Потрясающая атмосфера, вкусная еда и очень красивые локации».</p><b>Елена, Москва</b><small>Тур «Киото»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=7" alt="Кирилл"><p>«Всё было спокойно, удобно и без лишней суеты».</p><b>Кирилл, Сочи</b><small>Тур «Золотой путь»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=8" alt="Наталья"><p>«Особенно понравились маленькие семейные места и прогулки по Киото».</p><b>Наталья, Тула</b><small>Тур «Сакура»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=9" alt="Артём"><p>«Путешествие получилось намного глубже, чем обычная экскурсионная поездка».</p><b>Артём, Омск</b><small>Тур «Токио»</small></article>
+<article><img src="https://i.pravatar.cc/100?img=10" alt="София"><p>«Вернулась домой с огромным количеством впечатлений и фотографий».</p><b>София, Киев</b><small>Тур «Алые клёны»</small></article>
+</div>
+</section>
+
+<section id="book" class="book reveal">
+<span class="section-no">08 / БРОНИРОВАНИЕ</span>
+<h2>Ваше путешествие<br>начинается <em>здесь</em></h2>
+<button class="primary-button" type="button" data-open>Выбрать тур</button>
+</section>
+
+</main>
+
+<footer>
+<strong>ТУДА В ЯПОНИЮ</strong>
+<span>© 2026 · Путешествия с характером</span>
+</footer>
+
+<div class="sticky"><button type="button" data-open>Забронировать тур <span>→</span></button></div>
+
+<div class="place-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="place-modal-title">
+<div class="place-modal-box">
+<button class="place-modal-close" type="button" aria-label="Закрыть окно">×</button>
+<img class="place-modal-image" src="" alt="">
+<div class="place-modal-content">
+<span class="section-no">МЕСТО В МАРШРУТЕ</span>
+<h2 id="place-modal-title" class="place-modal-title"></h2>
+<p class="place-modal-description"></p>
+<button class="place-modal-action" type="button">Хочу увидеть</button>
+</div>
+</div>
+</div>
+
+<div class="contrast-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contrast-modal-title">
+<div class="contrast-modal-box">
+<button class="contrast-modal-close" type="button" aria-label="Закрыть окно">×</button>
+<img class="contrast-modal-image" src="" alt="">
+<div class="contrast-modal-content">
+<span class="section-no">МАЛЕНЬКАЯ ИСТОРИЯ</span>
+<h2 id="contrast-modal-title" class="contrast-modal-title"></h2>
+<p class="contrast-modal-text"></p>
+<button class="contrast-modal-action" type="button">Включить в мой тур</button>
+</div>
+</div>
+</div>
+
+<div class="route-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="route-modal-title">
+<div class="route-modal-box">
+<button class="route-modal-close" type="button" aria-label="Закрыть окно">×</button>
+<img class="route-modal-image" src="" alt="">
+<div class="route-modal-content">
+<span class="section-no">ИСТОРИЯ МАРШРУТА</span>
+<h2 id="route-modal-title" class="route-modal-title"></h2>
+<p class="route-modal-text"></p>
+<button class="route-modal-action" type="button">Хочу этот маршрут</button>
+</div>
+</div>
+</div>
+
+<div class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+<div class="modal-box">
+<button class="close" type="button" aria-label="Закрыть форму">×</button>
+<span class="section-no">БРОНИРОВАНИЕ</span>
+<h2 id="booking-modal-title">Ваша Япония<br><em>начинается здесь</em></h2>
+<form>
+<label>ФИО<input required name="name" autocomplete="name" placeholder="Иван Иванов"></label>
+<label>Телефон<input required name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
+<label>E-mail<input required name="email" type="email" autocomplete="email" placeholder="hello@example.com"></label>
+<label>Дата тура<select name="date"><option>12—21 апреля 2027 · Сакура</option><option>18—27 мая 2027 · Золотой путь</option><option>02—11 ноября 2027 · Алые клёны</option></select></label>
+<label>Количество туристов<input name="guests" type="number" min="1" max="20" value="2"></label>
+<label>Комментарий к заявке<textarea name="comment" rows="3" placeholder="Расскажите о ваших пожеланиях"></textarea></label>
+<button type="submit">Отправить заявку</button>
+<p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+</form>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
