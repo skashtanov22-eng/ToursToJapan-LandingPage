@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Backups created by tools/optimize_images.py
+*.bak
+
+# Original downloaded images (large, not needed on the site)
+images/originals/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
